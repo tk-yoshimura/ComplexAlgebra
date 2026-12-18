@@ -1,9 +1,11 @@
 ﻿using Algebra;
 using DoubleDouble;
 using DoubleDoubleComplex;
+using System.Diagnostics;
 
 namespace ComplexAlgebra {
     public partial class ComplexMatrixHP {
+        [DebuggerBrowsable(DebuggerBrowsableState.Never)]
         private const int singular_pivot_square_exponent = -400;
 
         private static (int[] pivot, int pivot_det, ComplexMatrixHP l, ComplexMatrixHP u) LUKernel(ComplexMatrixHP m) {

@@ -1,9 +1,13 @@
 ﻿using DoubleDouble;
 using DoubleDoubleComplex;
+using System.Diagnostics;
 
 namespace ComplexAlgebra {
     public partial class ComplexMatrixHP {
+        [DebuggerBrowsable(DebuggerBrowsableState.Never)]
         private const int eigen_deflation_exponent = -203;
+
+        [DebuggerBrowsable(DebuggerBrowsableState.Never)]
         private const int eigen_residual_exponent = -196;
 
         public static ComplexHP[] EigenValues(ComplexMatrixHP m, int precision_level = -1) =>

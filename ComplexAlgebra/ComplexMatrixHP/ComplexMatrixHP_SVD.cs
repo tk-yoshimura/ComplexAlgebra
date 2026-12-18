@@ -1,8 +1,10 @@
 ﻿using DoubleDouble;
 using DoubleDoubleComplex;
+using System.Diagnostics;
 
 namespace ComplexAlgebra {
     public partial class ComplexMatrixHP {
+        [DebuggerBrowsable(DebuggerBrowsableState.Never)]
         private const int svd_tolerance_exponent = -200;
 
         public static (ComplexMatrixHP u, ComplexVectorHP s, ComplexMatrixHP v) SVD(ComplexMatrixHP m) {
